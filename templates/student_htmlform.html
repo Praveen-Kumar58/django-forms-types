@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>HTML forms </h1>
+        <form action="" method="POST">
+            {% csrf_token %}
+            
+            <label for="sid">Student UID : </label>
+            <input type="number" name="sid" id="sid">
+            <br><br>
+            <label for="na">Student Name: </label>
+            <input type="text" name="na" id="na">
+            <br><br>
+            
+            <label for="sl">Student Location : </label>
+            <input type="text" name="sl" id="sl">
+
+            <br><br>
+
+            <input type="submit" value="Enter">
+
+        </form>
+    </center>
+</body>
+</html>
